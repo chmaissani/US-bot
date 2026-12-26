@@ -227,17 +227,17 @@
   "COST": "hold",
   "WMT": "hold",
   "JNJ": "buy",
-  "PG": "hold",
+  "PG": "hot",
   "KO": "hold",
   "PEP": "down",
   "HD": "hold",
   "MCD": "hold",
   "UNH": "buy",
-  "ISRG": "down",
+  "ISRG": "hold",
   "ADBE": "down",
   "ORCL": "down",
   "TXN": "hold",
-  "LIN": "buy",
+  "LIN": "hold",
   "SPGI": "hold",
   "BRK-B": "hold",
   "ABBV": "hold",
@@ -248,6 +248,6 @@
   "HLAL": "buy"
  },
  "scan_day": "2026-12-25",
- "report_week": "2026-51",
+ "report_week": "2026-52",
  "v_earnwarn": true
 }
